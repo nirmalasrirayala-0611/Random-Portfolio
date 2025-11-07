@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Rayala Nirmala Sri portfolio</title>
+    <meta name="description" content="Web Development - HTML, CSS, JS, and modern technologies. Creating beautiful, functional digital experiences.">
+    <meta name="author" content="Nirmala Sri Developer">
+    <meta name="keywords" content="web developer portfolio">
+    
+    <meta property="og:title" content="Nirmala SriDeveloper - Web Developement Portfolio">
+    <meta property="og:description" content="Web Development - HTML, CSS, JS, and modern technologies. Creating beautiful, functional digital experiences.">
+    <meta property="og:type" content="website">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <button class="nav-logo" onclick="scrollToSection('home')">
+                Rayala <span class="nav-logo-accent">Nirmala Sri</span>
+            </button>
+            
+            <!-- Desktop Navigation -->
+            <div class="nav-links desktop-nav">
+                <button class="nav-link" onclick="scrollToSection('home')">Home</button>
+                <button class="nav-link" onclick="scrollToSection('about')">About</button>
+                <button class="nav-link" onclick="scrollToSection('projects')">Projects</button>
+                <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+              <!--  <button class="btn btn-primary btn-sm">Download CV</button> -->
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars" id="menuIcon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="nav-link" onclick="scrollToSection('home')">Home</button>
+            <button class="nav-link" onclick="scrollToSection('about')">About</button>
+            <button class="nav-link" onclick="scrollToSection('projects')">Projects</button>
+            <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+            <button class="btn btn-primary btn-sm mobile-cv-btn">Download CV</button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-in">
+                    Rayala  <span class="hero-title-accent">Nirmala Sri</span>
+                </h1>
+                <p class="hero-subtitle">Web Developement</p>
+                <p class="hero-description">
+                    Crafting beautiful, functional web experiences with modern technologies. 
+                    Passionate about clean code, innovative design, and user-centered solutions.
+                </p>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-secondary btn-lg" onclick="scrollToSection('projects')">
+                        View My Work
+                    </button>
+                    <button class="btn btn-outline btn-lg" onclick="scrollToSection('contact')">
+                        Get In Touch
+                    </button>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/nirmalasrirayala-0611" class="social-link" target="_blank" >
+                        <i class="fab fa-github" target="_blank"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/nirmala-sri-rayala-977a38378?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="nirmalasrirayala99@gmail.com" class="social-link" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+
+                <button class="scroll-indicator" onclick="scrollToSection('about')">
+                    <i class="fas fa-arrow-down animate-bounce"></i>
+                </button>
+            </div>
+
+            <!-- Floating Elements -->
+            <div class="floating-element floating-1"></div>
+            <div class="floating-element floating-2"></div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        About <span class="text-accent">Me</span>
+                    </h2>
+                    <p class="section-description">
+                        I'm a passionate developer with  creating digital solutions 
+                        that make a difference. I love turning complex problems into simple, beautiful designs.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3 class="about-subtitle">My Journey</h3>
+                        <p class="about-paragraph">
+                            My journey in web development started during college when I built my first website. 
+                            Since then, I've worked with startups and established companies, helping them bring 
+                            their digital visions to life.
+                        </p>
+                        <p class="about-paragraph">
+                            I believe in writing clean, maintainable code and creating intuitive user experiences. 
+                            When I'm not coding, you'll find me exploring new technologies, contributing to open-source 
+                            projects, or hiking in the mountains.
+                        </p>
+                        
+                        <div class="skills-section">
+                            <h4 class="skills-title">Core Technologies</h4>
+                            <div class="skills-tags">
+                                <span class="skill-tag">HTML</span>
+                                <!-- <span class="skill-tag">TypeScript</span> -->
+                               <!--  <span class="skill-tag">Next.js</span> -->
+                               <!--  <span class="skill-tag">Node.js</span> -->
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">SQL</span>
+                                <span class="skill-tag"> CSS</span>
+                                <span class="skill-tag">JSON</span> 
+                               <!--  <span class="skill-tag">AWS</span> -->
+                                <!-- <span class="skill-tag">Docker</span> -->
+                                <span class="skill-tag">Git</span>
+                               <!-- <span class="skill-tag">MongoDB</span> -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="services">
+                        <h3 class="about-subtitle">What I Do</h3>
+                        <div class="services-grid">
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <h4 class="service-title">Frontend Development</h4>
+                                <p class="service-description">Modern, responsive web applications  and cutting-edge frameworks.</p>
+                            </div>
+
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-server"></i>
+                                </div>
+                                <h4 class="service-title">Backend Development</h4>
+                                <p class="service-description">Scalable server-side solutions with services.</p>
+                            </div>
+<!--
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-palette"></i>
+                                </div>
+                                <h4 class="service-title">UI/UX Design</h4>
+                                <p class="service-description">User-centered design approach with modern interfaces and seamless experiences.</p>
+                            </div>
+
+                            <div class="service-card">
+                                <div class="service-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <h4 class="service-title">Mobile Development</h4>
+                                <p class="service-description">Cross-platform mobile applications with React Native and progressive web apps.</p>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        Featured <span class="text-accent">Projects</span>
+                    </h2>
+                    <p class="section-description">
+                        Here are some of my recent projects that showcase my skills in web development
+                         and problem-solving.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&h=300&fit=crop" alt="E-Commerce Platform">
+                            <div class="project-overlay">
+                                <div class="project-buttons">
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fab fa-github"></i> Code
+                                    </button>
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fas fa-external-link-alt"></i> Live
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Real Estate Platform</h3>
+                            <p class="project-description">
+                                A full-stack real-estate integration. Features include user authentication, product management, and secure payments.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">JS</span>
+                                <span class="project-tag">JSON</span>
+                               
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=500&h=300&fit=crop" alt="Task Management App">
+                            <div class="project-overlay">
+                                <div class="project-buttons">
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fab fa-github"></i> Code
+                                    </button>
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fas fa-external-link-alt"></i> Live
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Portfolio </h3>
+                            <p class="project-description">
+                                Collaborative project management with real-time, user interface, dynamic
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">JS</span>
+                            </div>
+                        </div>
+                    </div>
+<!--
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=500&h=300&fit=crop" alt="Weather Dashboard">
+                            <div class="project-overlay">
+                                <div class="project-buttons">
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fab fa-github"></i> Code
+                                    </button>
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fas fa-external-link-alt"></i> Live
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Weather Dashboard</h3>
+                            <p class="project-description">
+                                Beautiful weather application with location-based forecasts, interactive maps, and detailed weather analytics with responsive design.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Next.js</span>
+                                <span class="project-tag">OpenWeather API</span>
+                                <span class="project-tag">Chart.js</span>
+                                <span class="project-tag">Vercel</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=500&h=300&fit=crop" alt="Portfolio Website">
+                            <div class="project-overlay">
+                                <div class="project-buttons">
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fab fa-github"></i> Code
+                                    </button>
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fas fa-external-link-alt"></i> Live
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Portfolio Website</h3>
+                            <p class="project-description">
+                                Modern, responsive portfolio website showcasing web development projects with smooth animations and optimized performance.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">React</span>
+                                <span class="project-tag">Tailwind CSS</span>
+                                <span class="project-tag">Framer Motion</span>
+                                <span class="project-tag">Netlify</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=500&h=300&fit=crop" alt="Social Media Dashboard">
+                            <div class="project-overlay">
+                                <div class="project-buttons">
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fab fa-github"></i> Code
+                                    </button>
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fas fa-external-link-alt"></i> Live
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Social Media Dashboard</h3>
+                            <p class="project-description">
+                                Analytics dashboard for social media management with real-time data visualization, scheduling features, and performance metrics.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Vue.js</span>
+                                <span class="project-tag">D3.js</span>
+                                <span class="project-tag">Express</span>
+                                <span class="project-tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=500&h=300&fit=crop" alt="Learning Management System">
+                            <div class="project-overlay">
+                                <div class="project-buttons">
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fab fa-github"></i> Code
+                                    </button>
+                                    <button class="btn btn-sm btn-secondary">
+                                        <i class="fas fa-external-link-alt"></i> Live
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Learning Management System</h3>
+                            <p class="project-description">
+                                Complete LMS platform with course creation, student progress tracking, video streaming, and interactive assignments.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">React</span>
+                                <span class="project-tag">Django</span>
+                                <span class="project-tag">PostgreSQL</span>
+                                <span class="project-tag">AWS S3</span>
+                            </div>
+                        </div>
+                    </div> -->
+                </div>
+
+              <!--  <div class="projects-cta">
+                    <button class="btn btn-primary btn-lg">View All Projects</button>
+                </div> -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-white">
+                        Let's <span class="text-accent-pink">Connect</span>
+                    </h2>
+                    <p class="section-description text-white-80">
+                        Have a project in mind? Let's discuss how we can work together to bring your ideas to life.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-form-container">
+                        <div class="card contact-card">
+                            <div class="card-header">
+                                <h3 class="card-title text-white">Send a Message</h3>
+                            </div>
+                            <div class="card-content">
+                                <form id="contactForm" class="contact-form">
+                                    <div class="form-group">
+                                        <input type="text" name="name" placeholder="Your Name" class="form-input" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <input type="email" name="email" placeholder="Your Email" class="form-input" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <textarea name="message" placeholder="Your Message" class="form-textarea" rows="5" required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-accent btn-lg btn-full">
+                                        <i class="fas fa-paper-plane"></i> Send Message
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info">
+                        <h3 class="contact-info-title">Get in Touch</h3>
+                        <p class="contact-info-description">
+                            I'm always open to discussing new opportunities, creative projects, 
+                            or just having a conversation about technology and design. Feel free to reach out!
+                        </p>
+                        
+                        <div class="contact-details">
+                            <a href="mailto:john@example.com" class="contact-item">
+                                <div class="contact-item-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-item-content">
+                                    <p class="contact-item-label">Email</p>
+                                    <p class="contact-item-value">nirmalasrirayala99@gmail.com</p>
+                                </div>
+                            </a>
+
+                            <a href="tel:+15551234567" class="contact-item">
+                                <div class="contact-item-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-item-content">
+                                    <p class="contact-item-label">Phone</p>
+                                    <p class="contact-item-value">+91 94936 95611</p>
+                                </div>
+                            </a>
+
+                            <div class="contact-item">
+                                <div class="contact-item-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-item-content">
+                                    <p class="contact-item-label">Location</p>
+                                    <p class="contact-item-value">IBM, Vijayawada, Andhra Pradesh</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social">
+                            <h4 class="contact-social-title">Follow Me</h4>
+                            <div class="contact-social-links">
+                                <a href="https://github.com/nirmalasrirayala-0611" class="contact-social-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/nirmala-sri-rayala-977a38378?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="contact-social-link">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                             
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <button class="footer-logo" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                        Rayala <span class="footer-logo-accent">Nirmala Sri</span>
+                    </button>
+                    <p class="footer-description">
+                        Passionate developer creating beautiful, functional web experiences. 
+                        Always learning, always building.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4 class="footer-section-title">Quick Links</h4>
+                    <ul class="footer-nav">
+                        <li><button onclick="scrollToSection('about')" class="footer-link">About</button></li>
+                        <li><button onclick="scrollToSection('projects')" class="footer-link">Projects</button></li>
+                        <li><button onclick="scrollToSection('contact')" class="footer-link">Contact</button></li>
+                       <!-- <li><a href="#" class="footer-link">Resume</a></li> -->
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4 class="footer-section-title">Let's Connect</h4>
+                    <div class="footer-social">
+                        <a href="https://github.com/nirmalasrirayala-0611" class="footer-social-link" target="_blank" >
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/nirmala-sri-rayala-977a38378?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="footer-social-link" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="nirmalasrirayala99@gmail.com" class="footer-social-link" target="_blank" rel="noopener noreferrer">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                    <p class="footer-availability">
+                        Available for freelance work and exciting projects.
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © <span id="currentYear"></span> Nirmala Sri 
+                </p>
+                <p class="footer-credit">
+                    Designed & Built by Nirmala Sri 
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <div class="toast-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <div class="toast-text">
+                <h4 class="toast-title">Message Sent!</h4>
+                <p class="toast-description">Thank you for reaching out. I'll get back to you soon.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
